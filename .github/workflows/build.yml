@@ -16,8 +16,8 @@ jobs:
           cd "$RUNNER_TEMP/cliente-ligero"
           cargo tauri build --bundles nsis
           mkdir -p "$GITHUB_WORKSPACE/salida"
-          cp src-tauri/target/release/cliente-ligero.exe src-tauri/target/release/bundle/nsis/*.exe "$GITHUB_WORKSPACE/salida/"
+          cp src-tauri/target/release/*.exe src-tauri/target/release/bundle/nsis/*.exe "$GITHUB_WORKSPACE/salida/"
       - uses: actions/upload-artifact@v4
         with:
-          name: cliente-ligero-windows
+          name: brisa-windows
           path: salida/
