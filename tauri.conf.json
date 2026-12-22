@@ -1,0 +1,9 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "Cliente Ligero",
+  "version": "0.1.0",
+  "identifier": "dev.ejemplo.clienteligero",
+  "build": { "frontendDist": "../ui" },
+  "app": { "windows": [] },
+  "bundle": { "active": true, "targets": "all", "icon": ["icons/icon.png", "icons/icon.ico"] }
+}
